@@ -1,0 +1,1246 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Website</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Animate.css pour les animations -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    
+    <!-- FontAwesome pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <!-- jQuery pour certaines animations (si nécessaire) -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    
+    
+    <!-- WOW.js pour les animations au défilement -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+
+    <script>
+    new WOW().init(); // Initialiser WOW.js
+    </script>
+    
+    <!-- Ajoute ici ton fichier CSS personnalisé -->
+    <link rel="stylesheet" href="CSS/CSS2.css">
+    </head>
+    <!-- Contenu de la page -->
+    <body>
+    <div class="wrapper">
+    <!-- Navigation -->
+    <header>
+        <nav class="custom-navbar">
+            <div class="brand-icon">
+                <a href="#accueil" aria-label="Logo du Restaurant">
+                    <i class="fa fa-utensils" aria-hidden="true"></i>
+                </a>
+            </div>            
+            <div class="custom-navbar-menu" id="navbarCollapse">
+                <ul class="custom-navbar-nav">
+                    <li class="custom-nav-item"><a href="#accueil" class="custom-nav-link active">Accueil</a></li>
+                    <li class="custom-nav-item"><a href="about.html" class="custom-nav-link">À propos</a></li>
+                    <li class="custom-nav-item"><a href="#services" class="custom-nav-link">Services</a></li>
+                    <li class="custom-nav-item"><a href="#menu" class="custom-nav-link">Menu</a></li>
+                    <li class="custom-nav-item"><a href="contact.html" class="custom-nav-link">Contact</a></li>
+                    <li class="custom-nav-item"><a href="speciality.html" class="custom-nav-link">Nos spécialités</a></li>
+                    <li class ="custom-nav-item"> <a href ="formulaire.html" class ="custom-nav-link">Inscription</a></li>
+                    <li class ="custom-nav-item"> <a href ="#Connexion" class ="custom-nav-link">Accède à ton compte</a></li>
+                </ul>
+            <a href="#reservation-section" class="custom-btn">Réserver une table</a>
+            </div> <!-- Fermeture ajoutée ici -->
+        </nav>
+    </header>
+</div>
+<!-- Accueil Section -->
+<section id="accueil">
+    <div class="hero-header">
+        <div class="hero-content">
+            <div class="text-left">
+                <h2 class="title">Savourez <br>nos délicieux plats</h2>
+                <p class="subtitle">Découvrez une cuisine exquise dans une ambiance chaleureuse et accueillante.</p>
+                <a href="#reservation-section" class="custom-btn">Réserver une table</a>
+            </div>
+            <div class="text-right">
+                <img src="image/restaurant2.jpg" class="rotate-image" alt="Restaurant Image">
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Section Connexion Améliorée -->
+<section id="Connexion">
+    <div class="form-container">
+        <header>
+            <h2>Connectez-vous</h2>
+        </header>
+
+        <form id="loginForm" action="javascript:void(0);" method="POST">
+            <div class="input-group">
+                <label for="username">Nom d'utilisateur</label>
+                <input type="text" id="username" name="username" required>
+            </div>
+
+            <div class="input-group">
+                <label for="userpwd">Mot de passe</label>
+                <input type="password" id="userpwd" name="userpwd" required>
+            </div>
+
+            <button type="submit">Se connecter</button>
+        </form>
+
+        <div id="message"></div>
+
+        <footer>
+            <p>Vous n'avez pas de compte ? <a href="formulaire.html">Créez-en un ici</a></p>
+        </footer>
+    </div>
+</section>
+
+<script src="javaScript/login.js"></script>  <!-- Script JS pour la gestion AJAX -->
+
+
+<!-- Popup de Réinitialisation -->
+<div id="resetPopup" class="popup">
+    <div class="popup-content">
+        <span class="close-btn" onclick="closePopup()">&times;</span>
+        <h2>Réinitialiser le mot de passe</h2>
+        <p>Entrez votre adresse e-mail pour recevoir un lien de réinitialisation.</p>
+        <input type="email" id="resetEmail" placeholder="Votre email" required>
+        <button onclick="sendResetLink()">Envoyer</button>
+    </div>
+</div>
+
+
+<!-- Services Section -->
+<section id="services">
+    <div class="custom-container">
+        <h2 class="section-title text-center">Nos Services</h2>
+        <!-- Liste des services -->
+        <div class="services-grid">
+            <div class="service-item">
+                <i class="fa fa-utensils icon"></i>
+                <h4 class="service-title">Dîner sur place</h4>
+                <p class="service-description">Profitez de notre ambiance chaleureuse et de nos plats exquis préparés par nos chefs talentueux.</p>
+            </div>
+
+            <div class="service-item">
+                <i class="fa fa-truck icon"></i>
+                <h4 class="service-title">Livraison à domicile</h4>
+                <p class="service-description">Commandez depuis chez vous et faites-vous livrer vos plats préférés directement à votre porte.</p>
+                <a href="#order-section" class="custom-btn">Commander en ligne</a>
+            </div>
+
+            <div class="service-item">
+                <i class="fa fa-calendar icon"></i>
+                <h4 class="service-title">Réservation de table</h4>
+                <p class="service-description">Réservez votre table à l'avance pour ne pas manquer une place. Nous vous attendons avec impatience !</p>
+                <a href="#reservation-section" class="custom-btn">Réserver maintenant</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Commande Section -->
+<section id="order-section">
+    <div class="custom-container">
+        <h5 class="section-title">Commandes en ligne</h5>
+        <h2 class="text-dark">Passez votre commande en ligne</h2>
+
+        <form id="orderForm" action="#" method="POST" onsubmit="handleOrder(event)">
+            <div class="form-grid">
+                <!-- Nom -->
+                <div class="form-group">
+                    <label for="order_name">Votre nom</label>
+                    <input type="text" id="order_name" name="order_name" required>
+                </div>
+
+                <!-- Email -->
+                <div class="form-group">
+                    <label for="order_email">Votre email</label>
+                    <input type="email" id="order_email" name="order_email" required>
+                </div>
+
+                <!-- Adresse de livraison -->
+                <div class="form-group">
+                    <label for="delivery_address">Adresse de livraison</label>
+                    <input type="text" id="delivery_address" name="delivery_address" required>
+                </div>
+
+                <!-- Choix du plat -->
+                <div class="form-group">
+                    <label for="menu_item">Choisissez votre plat</label>
+                    <select id="menu_item" name="menu_item" required>
+                        <option value="">-- Sélectionner un plat --</option>
+                        <option value="plat_1">Plat 1</option>
+                        <option value="plat_2">Plat 2</option>
+                        <option value="plat_3">Plat 3</option>
+                        <option value="plat_4">Plat 4</option>
+                    </select>
+                </div>
+
+                <!-- Quantité -->
+                <div class="form-group">
+                    <label for="quantity">Quantité</label>
+                    <input type="number" id="quantity" name="quantity" min="1" required>
+                </div>
+
+                <!-- Demande spéciale -->
+                <div class="form-group full-width">
+                    <label for="order_request">Demande spéciale</label>
+                    <textarea id="order_request" name="order_request" rows="4"></textarea>
+                </div>
+
+                <!-- Bouton de soumission -->
+                <div class="form-group full-width">
+                    <button class="custom-btn" type="submit">Commander maintenant</button>
+                </div>
+            </div>
+        </form>
+    </div>
+</section>
+
+<!-- Récapitulatif de la commande -->
+<div id="orderSummary" class="order-summary">
+    <h3>Commande effectuée</h3>
+    <p id="orderSummaryText"></p>
+</div>
+
+<!-- Section Services -->
+<div class="services-container">
+    <div class="service-item">
+        <i class="fa fa-user-tie icon"></i>
+        <h5>Chefs expérimentés</h5>
+        <p>Des chefs talentueux et passionnés pour vous offrir une expérience culinaire exceptionnelle.</p>
+    </div>
+    
+    <div class="service-item">
+        <i class="fa fa-utensils icon"></i>
+        <h5>Cuisine de qualité</h5>
+        <p>Des plats préparés avec des ingrédients frais et soigneusement sélectionnés.</p>
+    </div>
+
+    <div class="service-item">
+        <i class="fa fa-seedling icon"></i>
+        <h5>Produits frais</h5>
+        <p>Des ingrédients frais et locaux pour une cuisine authentique et savoureuse.</p>
+    </div>
+
+    <div class="service-item">
+        <i class="fa fa-cart-plus icon"></i>
+        <h5>Commande en ligne</h5>
+        <p>Commandez vos plats préférés directement depuis notre site en toute simplicité.</p>
+    </div>
+
+    <div class="service-item">
+        <i class="fa fa-headset icon"></i>
+        <h5>Service 24/7</h5>
+        <p>Notre équipe est disponible 24 heures sur 24, 7 jours sur 7, pour répondre à vos besoins.</p>
+    </div>
+</div>
+
+<!-- Section À propos de nous -->
+<div class="about-us-section">
+    <div class="about-us-container">
+        <div class="about-us-content">
+            <!-- Colonne Image -->
+            <div class="image-column">
+                <div class="image-grid">
+                    <div class="img-large"><img src="image/patilla.jpg" alt="Patilla"></div>
+                    <div class="img-small"><img src="image/lahrira.jpg" alt="Lahrira"></div>
+                    <div class="img-small"><img src="image/taktouka.jpg" alt="Taktouka"></div>
+                    <div class="img-large"><img src="image/gateau.jpg" alt="Gâteau"></div>
+                </div>
+            </div>
+
+            <!-- Colonne Texte -->
+            <div class="text-column">
+                <h5 class="selection-title">À propos de nous</h5>
+                <h1>Bienvenue à <i class="fa fa-utensils"></i> Restaurant</h1>
+                <p>Notre restaurant offre une expérience culinaire inoubliable, alliant des plats traditionnels et modernes dans un cadre chaleureux et accueillant.</p>
+                <p>Nos chefs mettent un point d'honneur à la qualité des ingrédients et à la présentation des plats.</p>
+
+                <div class="statistics">
+                    <div class="stat-item">
+                        <h1 id="experience-number">1</h1>
+                        <p>Années d'<br><strong>Expérience</strong></p>
+                    </div>
+                
+                    <div class="stat-item">
+                        <h1 id="chefs-number">1</h1>
+                        <p><strong>Chefs</strong><br>Populaires</p>
+                    </div>
+                </div>                
+                <button class="learn-more-btn" onclick="openAboutModal()">En savoir plus</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal "En savoir plus" -->
+<div class="modal" id="enSavoirPlusModal" style="display:none;">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h5>En savoir plus</h5>
+            <button class="close-btn" onclick="closeAboutModal()">✖</button>
+        </div>
+        <div class="modal-body">
+            <p>Depuis 15 ans, nous nous efforçons de vous offrir des plats exceptionnels réalisés par nos chefs talentueux.</p>
+            <p>Nous sommes fiers d'avoir plus de 50 chefs talentueux qui apportent leur expertise et leur amour de la cuisine.</p>
+        </div>
+    </div>
+</div>
+<!-- Menu des Plats -->
+<section id="menu">
+    <div class="container py-5">
+        <div class="text-center">
+            <h5 class="section-title">Menu des Plats</h5>
+            <h2 class="mb-5">Articles les Plus Populaires</h2>
+        </div>
+        <!-- Onglets du menu -->
+        <div class="tabs">
+            <div class="tab" onclick="showTab('petit-dejeuner')">
+                <i class="icon">☕</i>
+                <h6>Petit-déjeuner</h6>
+            </div>
+            <div class="tab" onclick="showTab('dejeuner')">
+                <i class="icon">🍔</i>
+                <h6>Déjeuner</h6>
+            </div>
+            <div class="tab" onclick="showTab('diner')">
+                <i class="icon">🍽️</i>
+                <h6>Dîner</h6>
+            </div>
+        </div>
+        <!-- Contenu des onglets -->
+        <div class="tab-content">
+            <!-- Petit-déjeuner -->
+            <div id="petit-dejeuner" class="tab-pane active">
+                <div class="item" onclick="updateModal('Pancakes_aesthetic.jpg', 'Pancakes aesthetic')">
+                    <img src="image/Pancakes_aesthetic.jpg" class="img-thumbnail" alt="Pancakes appétissants sur une assiette">
+                    <div class="text">
+                        <h5>Pancakes aesthetic <span class="price">$10</span></h5>
+                        <small>Délicieux pancakes moelleux, servis avec du sirop d'érable.</small>
+                        <div class="quantity-controls">
+                            <button onclick="updateQuantity('Pancakes', -1)">-</button>
+                            <span id="quantity-Pancakes">0</span>
+                            <button onclick="updateQuantity('Pancakes', 1)">+</button>
+                        </div>
+                        <div id="stars-Pancakes" class="stars">
+                            <span onclick="rate('Pancakes', 1)">★</span>
+                            <span onclick="rate('Pancakes', 2)">★</span>
+                            <span onclick="rate('Pancakes', 3)">★</span>
+                            <span onclick="rate('Pancakes', 4)">★</span>
+                            <span onclick="rate('Pancakes', 5)">★</span>
+                        </div>
+                        <button class="like-btn" onclick="increaseLikes('Pancakes')">❤️ <span id="likes-Pancakes">10</span></button>
+                        </div>
+                </div>
+                <div class="item" onclick="updateModal('moroccan_breakfast.jpg', 'moroccan breakfast')">
+                    <img src="image/moroccan_breakfast.jpg" class="img-thumbnail" alt="Petit déjeuner marocain avec des crêpes et du thé">
+                    <div class="text">
+                        <h5>moroccan breakfast <span class="price">$35</span></h5>
+                        <small>Petit-déjeuner traditionnel marocain : omelette moelleuse aux herbes et fromage.</small>
+                        <div class="quantity-controls">
+                            <button onclick="updateQuantity('moroccan_breakfast', -1)">-</button>
+                            <span id="quantity-moroccan_breakfast">0</span>
+                            <button onclick="updateQuantity('moroccan_breakfast', 1)">+</button>
+                        </div>
+                        <div id="stars-moroccan_breakfast" class="stars">
+                            <span onclick="rate('moroccan_breakfast', 1)">★</span>
+                            <span onclick="rate('moroccan_breakfast', 2)">★</span>
+                            <span onclick="rate('moroccan_breakfast', 3)">★</span>
+                            <span onclick="rate('moroccan_breakfast', 4)">★</span>
+                            <span onclick="rate('moroccan_breakfast', 5)">★</span>
+                        </div>
+                        <button class="like-btn" onclick="increaseLikes('moroccan_breakfast')">❤️ <span id="likes-moroccan_breakfast">10</span></button>
+                    </div>
+                </div>
+                <div class="item" onclick="updateModal('Petit_déjeuner_à_base_davocat.jpg', 'Petit déjeuner à base d\'avocat')">
+                    <img src="image/Petit_dejeuner_a_base_davocat.jpg" class="img-thumbnail" alt="Petit déjeuner avec avocat, pain et œufs">
+                    <div class="text">
+                        <h5>Petit déjeuner à base d'avocat <span class="price">$25</span></h5>
+                        <small>Petit-déjeuner frais et nourrissant à base d'avocat, parfait pour bien commencer la journée.</small>
+                        <div class="quantity-controls">
+                            <button onclick="updateQuantity('Petit_dejeuner_a_base_davocat', -1)">-</button>
+                            <span id="quantity-Petit_dejeuner_a_base_davocat">0</span>
+                            <button onclick="updateQuantity('Petit_dejeuner_a_base_davocat', 1)">+</button>
+                        </div>
+                        <div id="stars-Petit_dejeuner_a_base_davocat" class="stars">
+                            <span onclick="rate('Petit_dejeuner_a_base_davocat', 1)">★</span>
+                            <span onclick="rate('Petit_dejeuner_a_base_davocat', 2)">★</span>
+                            <span onclick="rate('Petit_dejeuner_a_base_davocat', 3)">★</span>
+                            <span onclick="rate('Petit_dejeuner_a_base_davocat', 4)">★</span>
+                            <span onclick="rate('Petit_dejeuner_a_base_davocat', 5)">★</span>
+                        </div>
+                        <button class="like-btn" onclick="increaseLikes('Petit_dejeuner_a_base_davocat')">❤️ <span id="likes-Petit_dejeuner_a_base_davocat">10</span></button>
+                    </div>
+                </div>
+                <div class="item" onclick="updateModal('Toste_aux_fruits_rouge.jpg', 'Toste aux fruits rouge')">
+                    <img src="image/Toste_aux_fruits_rouge.jpg" class="img-thumbnail" alt="Toast garni de fruits rouges">
+                    <div class="text">
+                        <h5>Toste aux fruits rouge <span class="price">$15</span></h5>
+                        <small>Toast croustillant garni de fruits rouges frais, pour un matin léger et délicieux.</small>
+                        <div class="quantity-controls">
+                            <button onclick="updateQuantity('Toste_aux_fruits_rouge', -1)">-</button>
+                            <span id="quantity-Toste_aux_fruits_rouge">0</span>
+                            <button onclick="updateQuantity('Toste_aux_fruits_rouge', 1)">+</button>
+                        </div>
+                        <div id="stars-Toste_aux_fruits_rouge" class="stars">
+                            <span onclick="rate('Toste_aux_fruits_rouge', 1)">★</span>
+                            <span onclick="rate('Toste_aux_fruits_rouge', 2)">★</span>
+                            <span onclick="rate('Toste_aux_fruits_rouge', 3)">★</span>
+                            <span onclick="rate('Toste_aux_fruits_rouge', 4)">★</span>
+                            <span onclick="rate('Toste_aux_fruits_rouge', 5)">★</span>
+                        </div>
+                        <button class="like-btn" onclick="increaseLikes('Toste_aux_fruits_rouge')">❤️ <span id="likes-Toste_aux_fruits_rouge">10</span></button>
+                    </div>
+                </div>
+                <div class="item" onclick="updateModal('gateau.jpg', 'Gateau')">
+                    <img src="image/gateau.jpg" class="img-thumbnail" alt="Délicieux gâteau avec glaçage et fruits">
+                    <div class="text">
+                        <h5>Gateau <span class="price">$50</span></h5>
+                        <small>Gâteau au chocolat délicieux avec des saveurs riches.</small>
+                        <div class="quantity-controls">
+                            <button onclick="updateQuantity('gateau', -1)">-</button>
+                            <span id="quantity-gateau">0</span>
+                            <button onclick="updateQuantity('gateau', 1)">+</button>
+                        </div>
+                        <div id="stars-gateau" class="stars">
+                            <span onclick="rate('gateau', 1)">★</span>
+                            <span onclick="rate('gateau', 2)">★</span>
+                            <span onclick="rate('gateau', 3)">★</span>
+                            <span onclick="rate('gateau', 4)">★</span>
+                            <span onclick="rate('gateau', 5)">★</span>
+                        </div>
+                        <button class="like-btn" onclick="increaseLikes('gateau')">❤️ <span id="likes-gateau">10</span></button>
+                    </div>
+                </div>
+                <div class="item" onclick="updateModal('Crêpes_à_la_Farine_de_Châtaigne.jpg', 'Crêpes à la Farine de Châtaigne')">
+                    <img src="image/Crepes_a_la_Farine_de_Chataigne.jpg" class="img-thumbnail" alt="Crêpes à la farine de châtaigne">
+                    <div class="text">
+                        <h5>Crêpes à la Farine de Châtaigne <span class="price">$8</span></h5>
+                        <small>Crêpes savoureuses à la farine de châtaigne, idéales pour un petit-déjeuner gourmand et plein de saveurs.</small>
+                        
+                        <div class="quantity-controls">
+                            <button onclick="updateQuantity('Crepes_a_la_Farine_de_Chataigne', -1)">-</button>
+                            <span id="quantity-Crepes_a_la_Farine_de_Chataigne">0</span>
+                            <button onclick="updateQuantity('Crepes_a_la_Farine_de_Chataigne', 1)">+</button>
+                        </div>
+                        <div id="stars-Crepes_a_la_Farine_de_Chataigne" class="stars">
+                            <span onclick="rate('Crepes_a_la_Farine_de_Chataigne', 1)">★</span>
+                            <span onclick="rate('Crepes_a_la_Farine_de_Chataigne', 2)">★</span>
+                            <span onclick="rate('Crepes_a_la_Farine_de_Chataigne', 3)">★</span>
+                            <span onclick="rate('Crepes_a_la_Farine_de_Chataigne', 4)">★</span>
+                            <span onclick="rate('Crepes_a_la_Farine_de_Chataigne', 5)">★</span>
+                        </div>
+                        <button class="like-btn" onclick="increaseLikes('Crepes_a_la_Farine_de_Chataigne')">❤️ <span id="likes-Crepes_a_la_Farine_de_Chataigne">10</span></button>
+                    </div>
+                </div>
+            </div>
+            <!-- Déjeuner -->
+            <div id="dejeuner" class="tab-pane">
+                <div class="item" onclick="updateModal('poulet_marocain.jpg', 'Poulet rôti aux épices')">
+                    <img src="image/poulet_marocain.jpg" class="img-thumbnail" alt="Poulet marocain avec légumes et épices">
+                    <div class="text">
+                        <h5>Poulet rôti aux épices <span class="price">$120</span></h5>
+                        <small>Djaj mhamer marocain, une spécialité savoureuse et parfumée.</small>
+                        <div class="quantity-controls">
+                            <button onclick="updateQuantity('poulet_marocain', -1)">-</button>
+                            <span id="quantity-poulet_marocain">0</span>
+                            <button onclick="updateQuantity('poulet_marocain', 1)">+</button>
+                        </div>
+                        <div id="stars-poulet_marocain" class="stars">
+                            <span onclick="rate('poulet_marocain', 1)">★</span>
+                            <span onclick="rate('poulet_marocain', 2)">★</span>
+                            <span onclick="rate('poulet_marocain', 3)">★</span>
+                            <span onclick="rate('poulet_marocain', 4)">★</span>
+                            <span onclick="rate('poulet_marocain', 5)">★</span>
+                        </div>
+                        <button class="like-btn" onclick="increaseLikes('poulet_marocain')">❤️ <span id="likes-poulet_marocain">10</span></button>
+                    </div>
+                </div>
+                <div class="item" onclick="updateModal('salade.jpg', 'Salade César')">
+                    <img src="image/salade.jpg" class="img-thumbnail" alt="Salade fraîche avec légumes variés">
+                    <div class="text">
+                        <h5>Salade César <span class="price">$35</span></h5>
+                        <small>Salade César croquante avec poulet grillé.</small>
+                        <div class="quantity-controls">
+                            <button onclick="updateQuantity('salade', -1)">-</button>
+                            <span id="quantity-salade">0</span>
+                            <button onclick="updateQuantity('salade', 1)">+</button>
+                        </div>
+                        <div id="stars_salade" class="stars">
+                            <span onclick="rate('salade', 1)">★</span>
+                            <span onclick="rate('salade', 2)">★</span>
+                            <span onclick="rate('salade', 3)">★</span>
+                            <span onclick="rate('salade', 4)">★</span>
+                            <span onclick="rate('salade', 5)">★</span>
+                        </div>
+                        <button class="like-btn" onclick="increaseLikes('salade')">❤️ <span id="likes-salade">10</span></button>
+                    </div>
+                </div>
+                <div class="item" onclick="updateModal('couscous.jpg', 'Moroccan Couscous')">
+                    <img src="image/couscous.jpg" class="img-thumbnail" alt="Couscous marocain avec légumes et viande">
+                    <div class="text">
+                        <h5>Moroccan Couscous <span class="price">$25</span></h5>
+                        <small>Semoule fine servie avec un ragoût de légumes et de viande, parfumée aux épices.</small>
+                        <div class="quantity-controls">
+                            <button onclick="updateQuantity('couscous', -1)">-</button>
+                            <span id="quantity-couscous">0</span>
+                            <button onclick="updateQuantity('couscous', 1)">+</button>
+                        </div>
+                        <div id="stars-couscous" class="stars">
+                            <span onclick="rate('couscous', 1)">★</span>
+                            <span onclick="rate('couscous', 2)">★</span>
+                            <span onclick="rate('couscous', 3)">★</span>
+                            <span onclick="rate('couscous', 4)">★</span>
+                            <span onclick="rate('couscous', 5)">★</span>
+                        </div>
+                        <button class="like-btn" onclick="increaseLikes('couscous')">❤️ <span id="likes-couscous">10</span></button>
+                    </div>
+                </div>
+                <div class="item" onclick="updateModal('pastilla.jpg', 'Pastilla')">
+                    <img src="image/pastilla.jpg" class="img-thumbnail" alt="Pastilla marocaine sucrée-salée">
+                    <div class="text">
+                        <h5>Pastilla <span class="price">$140</span></h5>
+                        <small>Pastilla marocaine traditionnelle, savoureuse et épicée.</small>
+                        <div class="quantity-controls">
+                            <button onclick="updateQuantity('pastilla', -1)">-</button>
+                            <span id="quantity-pastilla">0</span>
+                            <button onclick="updateQuantity('pastilla', 1)">+</button>
+                        </div>
+                        <div id="stars-pastilla" class="stars">
+                            <span onclick="rate('pastilla', 1)">★</span>
+                            <span onclick="rate('pastilla', 2)">★</span>
+                            <span onclick="rate('pastilla', 3)">★</span>
+                            <span onclick="rate('pastilla', 4)">★</span>
+                            <span onclick="rate('pastilla', 5)">★</span>
+                        </div>
+                        <button class="like-btn" onclick="increaseLikes('pastilla')">❤️ <span id="likes-pastilla">10</span></button>
+                    </div>
+                </div>
+                <div class="item" onclick="updateModal('taktouka.jpg', 'Taktouka')">
+                    <img src="image/taktouka.jpg" class="img-thumbnail" alt="Taktouka, salade marocaine de poivrons et tomates">
+                    <div class="text">
+                        <h5>Taktouka <span class="price">$20</span></h5>
+                        <small>Plat marocain à base de tomates et poivrons.</small>
+                        <div class="quantity-controls">
+                            <button onclick="updateQuantity('taktouka', -1)">-</button>
+                            <span id="quantity-taktouka">0</span>
+                            <button onclick="updateQuantity('taktouka', 1)">+</button>
+                        </div>
+                        <div id="stars-taktouka" class="stars">
+                            <span onclick="rate('taktouka', 1)">★</span>
+                            <span onclick="rate('taktouka', 2)">★</span>
+                            <span onclick="rate('taktouka', 3)">★</span>
+                            <span onclick="rate('taktouka', 4)">★</span>
+                            <span onclick="rate('taktouka', 5)">★</span>
+                        </div>
+                        <button class="like-btn" onclick="increaseLikes('taktouka')">❤️ <span id="likes-taktouka">10</span></button>
+                    </div>
+                </div>
+                <div class="item" onclick="updateModal('plat_cameroun.jpg', 'Ndolé')">
+                    <img src="image/plat_cameroun.jpg" class="img-thumbnail" alt="Plat traditionnel camerounais">
+                    <div class="text">
+                        <h5>Ndolé <span class="price">$150</span></h5>
+                        <small>Ndolé : plat camerounais à base de feuilles de ndolé, viande et crevettes, mijoté dans une sauce riche et épicée.</small>
+                        <div class="quantity-controls">
+                            <button onclick="updateQuantity('plat_cameroun', -1)">-</button>
+                            <span id="quantity-plat_cameroun">0</span>
+                            <button onclick="updateQuantity('plat_cameroun', 1)">+</button>
+                        </div>
+                        <div id="stars-plat-cameroun" class="stars">
+                            <span onclick="rate('plat_cameroun', 1)">★</span>
+                            <span onclick="rate('plat_cameroun', 2)">★</span>
+                            <span onclick="rate('plat_cameroun', 3)">★</span>
+                            <span onclick="rate('plat_cameroun', 4)">★</span>
+                            <span onclick="rate('plat_cameroun', 5)">★</span>
+                        </div>
+                        <button class="like-btn" onclick="increaseLikes('plat_cameroun')">❤️ <span id="likes-plat_cameroun">10</span></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dîner -->
+            <div id="diner" class="tab-pane">
+                <div class="item" onclick="updateModal('plat1.jpg', 'Addike')">
+                    <img src="image/plat1.jpg" class="img-thumbnail" alt="Plat savoureux avec sauce et accompagnement">
+                    <div class="text">
+                        <h5>Addike <span class="price">$20</span></h5>
+                        <small>Plat camerounais à base de farine de maïs, accompagné de sauce tomate épicée et de viande ou poisson.</small>
+                        <div class="quantity-controls">
+                            <button onclick="updateQuantity('Addike', -1)">-</button>
+                            <span id="quantity-Addike">0</span>
+                            <button onclick="updateQuantity('Addike', 1)">+</button>
+                        </div>
+                        <div id="stars-Addike" class="stars">
+                            <span onclick="rate('Addike', 1)">★</span>
+                            <span onclick="rate('Addike', 2)">★</span>
+                            <span onclick="rate('Addike', 3)">★</span>
+                            <span onclick="rate('Addike', 4)">★</span>
+                            <span onclick="rate('Addike', 5)">★</span>
+                        </div>
+                        <button class="like-btn" onclick="increaseLikes('Addike')">❤️ <span id="likes-Addike">10</span></button>
+                    </div>
+                </div>
+                <div class="item" onclick="updateModal('plat2.jpg', 'Alloko')">
+                    <img src="image/plat2.jpg" class="img-thumbnail" alt="Plat exotique avec viande et légumes">
+                    <div class="text">
+                        <h5>Alloko <span class="price">$15</span></h5>
+                        <small>Délicieuses bananes plantains frites, servies avec une sauce pimentée, un véritable délice ouest-africain.</small>
+                        <div class="quantity-controls">
+                            <button onclick="updateQuantity('Alloko', -1)">-</button>
+                            <span id="quantity-Alloko">0</span>
+                            <button onclick="updateQuantity('Alloko', 1)">+</button>
+                        </div>
+                        <div id="stars-Alloko" class="stars">
+                            <span onclick="rate('Alloko', 1)">★</span>
+                            <span onclick="rate('Alloko', 2)">★</span>
+                            <span onclick="rate('Alloko', 3)">★</span>
+                            <span onclick="rate('Alloko', 4)">★</span>
+                            <span onclick="rate('Alloko', 5)">★</span>
+                        </div>
+                        <button class="like-btn" onclick="increaseLikes('Alloko')">❤️ <span id="likes-Alloko">10</span></button>
+                    </div>
+                </div>
+                <div class="item" onclick="updateModal('eru.jpg', 'Eru')">
+                    <img src="image/eru.jpg" class="img-thumbnail" alt="Eru, plat camerounais à base de feuilles et viande">
+                    <div class="text">
+                        <h5>Eru <span class="price">$15</span></h5>
+                        <small>Plat camerounais à base de feuilles d'eru, mijotées avec viande, poisson, et épices, un délice riche et savoureux.</small>
+                        <div class="quantity-controls">
+                            <button onclick="updateQuantity('eru', -1)">-</button>
+                            <span id="quantity-eru">0</span>
+                            <button onclick="updateQuantity('eru', 1)">+</button>
+                        </div>
+                        <div id="stars-eru" class="stars">
+                            <span onclick="rate('eru', 1)">★</span>
+                            <span onclick="rate('eru', 2)">★</span>
+                            <span onclick="rate('eru', 3)">★</span>
+                            <span onclick="rate('eru', 4)">★</span>
+                            <span onclick="rate('eru', 5)">★</span>
+                        </div>
+                        <button class="like-btn" onclick="increaseLikes('eru')">❤️ <span id="likes-eru">10</span></button>
+                    </div>
+                </div>
+                <div class="item" onclick="updateModal('plat4.jpg', 'Beignets de haricots')">
+                    <img src="image/plat4.jpg" class="img-thumbnail" alt="Un délicieux plat traditionnel">
+                    <div class="text">
+                        <h5>Beignets de haricots <span class="price">$15</span></h5>
+                        <small>Délicieux beignets frits à base de haricots écrasés, parfumés d'épices et de saveurs camerounaises.</small>
+                        <div class="quantity-controls">
+                            <button onclick="updateQuantity('Beignets_de_haricots', -1)">-</button>
+                            <span id="quantity-Beignets_de_haricots">0</span>
+                            <button onclick="updateQuantity('Beignets_de_haricots', 1)">+</button>
+                        </div>
+                        <div id="stars-Beignets_de_haricots" class="stars">
+                            <span onclick="rate('Beignets_de_haricots', 1)">★</span>
+                            <span onclick="rate('Beignets_de_haricots', 2)">★</span>
+                            <span onclick="rate('Beignets_de_haricots', 3)">★</span>
+                            <span onclick="rate('Beignets_de_haricots', 4)">★</span>
+                            <span onclick="rate('Beignets_de_haricots', 5)">★</span>
+                        </div>
+                        <button class="like-btn" onclick="increaseLikes('Beignets_de_haricots')">❤️ <span id="likes-Beignets_de_haricots">10</span></button>
+                    </div>
+                </div>
+                <div class="item" onclick="updateModal('Poisson_Braise_Camerounais.jpg', 'Poisson Braisé Camerounais')">
+                    <img src="image/Poisson_Braise_Camerounais.jpg" class="img-thumbnail" alt="Poisson braisé camerounais avec épices">
+                    <div class="text">
+                        <h5>Poisson Braisé Camerounais <span class="price">$15</span></h5>
+                        <small>Poisson mariné avec des épices locales, grillé à la perfection pour un goût savoureux et authentique.</small>
+                        <div class="quantity-controls">
+                            <button onclick="updateQuantity('Poisson_Braise_Camerounais', -1)">-</button>
+                            <span id="quantity-Poisson_Braise_Camerounais">0</span>
+                            <button onclick="updateQuantity('Poisson_Braise_Camerounais', 1)">+</button>
+                        </div>
+                        <div id="stars-Poisson_Braise_Camerounais" class="stars">
+                            <span onclick="rate('Poisson_Braise_Camerounais', 1)">★</span>
+                            <span onclick="rate('Poisson_Braise_Camerounais', 2)">★</span>
+                            <span onclick="rate('Poisson_Braise_Camerounais', 3)">★</span>
+                            <span onclick="rate('Poisson_Braise_Camerounais', 4)">★</span>
+                            <span onclick="rate('Poisson_Braise_Camerounais', 5)">★</span>
+                        </div>
+                        <button class="like-btn" onclick="increaseLikes('Poisson_Braise_Camerounais')">❤️ <span id="likes-Poisson_Braise_Camerounais">10</span></button>
+                    </div>
+                </div>
+                <div class="item" onclick="updateModal('Tajine.jpg', 'Tajine de Poulet, Olives et Citron')">
+                    <img src="image/Tajine.jpg" class="img-thumbnail" alt="Tajine marocain aux légumes et viande">
+                    <div class="text">
+                        <h5>Tajine de Poulet, Olives et Citron <span class="price">$100</span></h5>
+                        <small>Un plat marocain délicieux et parfumé, alliant tendreté du poulet et saveurs acidulées.</small>
+                        <div class="quantity-controls">
+                            <button onclick="updateQuantity('Tajine', -1)">-</button>
+                            <span id="quantity-Tajine">0</span>
+                            <button onclick="updateQuantity('Tajine', 1)">+</button>
+                        </div>
+                        <div id="stars-Tajine" class="stars">
+                            <span onclick="rate('Tajine', 1)">★</span>
+                            <span onclick="rate('Tajine', 2)">★</span>
+                            <span onclick="rate('Tajine', 3)">★</span>
+                            <span onclick="rate('Tajine', 4)">★</span>
+                            <span onclick="rate('Tajine', 5)">★</span>
+                        </div>
+                        <button class="like-btn" onclick="increaseLikes('Tajine')">❤️ <span id="likes-Tajine">10</span></button>
+                    </div>
+                </div>
+            </div>
+        </div> 
+    </div>
+</section>
+<!-- Panier -->
+<div id="cart">
+    <button id="close-cart" onclick="closeCart()">✖</button>
+    <h3>Panier</h3>
+    <ul id="cart-items"></ul>
+    <p>Total: <span id="cart-total">$0.00</span></p>
+</div>
+
+<!-- Bouton pour ouvrir/fermer le panier -->
+<button id="toggle-cart" onclick="toggleCart()">🛒</button>
+
+<div class="container" id="mediaSection">
+    <!-- Section Vidéo et Audio -->
+    <div class="media-container">
+        <div class="video-section">
+            <h3>Vidéo YouTube</h3>
+            <div class="ratio">
+                <iframe src="https://www.youtube.com/embed/xPPLbEFbCAo?mute=1&autoplay=1&loop=1&playlist=xPPLbEFbCAo" 
+                    allow="autoplay; encrypted-media" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="audio-section">
+            <h3>Audio SoundCloud</h3>
+            <iframe class="audio-iframe" allow="autoplay" 
+                src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/12345678&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true">
+            </iframe>
+
+            <p>
+                <a href="https://soundcloud.com/exempleaudio" target="_blank">Écouter sur SoundCloud</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- Section Tableau -->
+    <div class="table-container">
+        <h3>Comparaison Gastronomie Marocaine & Camerounaise</h3>
+        <table>
+            <tr>
+                <th>Critères</th>
+                <th>Maroc</th>
+                <th>Avis (%)</th>
+                <th>Cameroun</th>
+                <th>Avis (%)</th>
+            </tr>
+            <tr>
+                <td>Saveurs</td>
+                <td>Sucré-salé, épices douces</td>
+                <td>
+                    <div class="bar-container">
+                        <div class="bar morocco" style="width: 85%;">85%</div>
+                    </div>
+                </td>
+                <td>Pimenté, saveurs intenses</td>
+                <td>
+                    <div class="bar-container">
+                        <div class="bar cameroon" style="width: 80%;">80%</div>
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td>Variété</td>
+                <td>Couscous, Tajine, Pastilla</td>
+                <td>
+                    <div class="bar-container">
+                        <div class="bar morocco" style="width: 90%;">90%</div>
+                    </div>
+                </td>
+                <td>Ndolé, Poulet DG, Koki</td>
+                <td>
+                    <div class="bar-container">
+                        <div class="bar cameroon" style="width: 88%;">88%</div>
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td>Popularité</td>
+                <td>Connue mondialement</td>
+                <td>
+                    <div class="bar-container">
+                        <div class="bar morocco" style="width: 95%;">95%</div>
+                    </div>
+                </td>
+                <td>Moins médiatisée</td>
+                <td>
+                    <div class="bar-container">
+                        <div class="bar cameroon" style="width: 70%;">70%</div>
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td>Épices</td>
+                <td>Épices douces</td>
+                <td>
+                    <div class="bar-container">
+                        <div class="bar morocco" style="width: 80%;">80%</div>
+                    </div>
+                </td>
+                <td>Épices fortes</td>
+                <td>
+                    <div class="bar-container">
+                        <div class="bar cameroon" style="width: 85%;">85%</div>
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td>Boissons</td>
+                <td>Thé à la menthe</td>
+                <td>
+                    <div class="bar-container">
+                        <div class="bar morocco" style="width: 92%;">92%</div>
+                    </div>
+                </td>
+                <td>Bissap, Vin de palme</td>
+                <td>
+                    <div class="bar-container">
+                        <div class="bar cameroon" style="width: 86%;">86%</div>
+                    </div>
+                </td>
+            </tr>
+        </table>
+    </div>
+</div>
+<!-- Reservations Section Start -->
+<div class="reservation-section">
+    <div id="reservation-section" class="reservation-form-container">
+        <div class="form-container">
+            <h5 class="section-title">
+                Réservations
+            </h5>
+            <h1 class="main-title">
+                Réservez une table en ligne
+            </h1>
+            <form id="reservationForm" action="#" method="POST" >
+                <div class="form-group">
+                    <!-- First Name -->
+                    <div class="form-floating">
+                        <input type="text" class="form-control" id="first_name" name="first_name" placeholder="Votre prénom" required>
+                        <label for="first_name">Votre prénom</label>
+                    </div>
+
+                    <!-- Last Name -->
+                    <div class="form-floating">
+                        <input type="text" class="form-control" id="last_name" name="last_name" placeholder="Votre nom" required>
+                        <label for="last_name">Votre nom</label>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="form-floating">
+                        <input type="email" class="form-control" id="email" name="email" placeholder="Votre email" required>
+                        <label for="email">Votre email</label>
+                    </div>
+
+                    <!-- Date and Time -->
+                    <div class="form-floating">
+                        <input type="datetime-local" class="form-control" id="datetime" name="datetime" required>
+                        <label for="datetime">Date et Heure</label>
+                    </div>
+
+                    <!-- Number of People -->
+                    <div class="form-floating">
+                        <select class="form-control" id="num_people" name="num_people" required onchange="toggleCustomNumberInput()">
+                            <option value="" disabled selected>Choisissez le nombre de personnes</option>
+                            <option value="1">1 Personne</option>
+                            <option value="2">2 Personnes</option>
+                            <option value="3">3 Personnes</option>
+                            <option value="4">4 Personnes</option>
+                            <option value="5">5 Personnes</option>
+                            <option value="6">6 Personnes</option>
+                            <option value="7">7 Personnes</option>
+                            <option value="8">8 Personnes</option>
+                            <option value="9">9 Personnes</option>
+                            <option value="10">10 Personnes</option>
+                            <option value="other">Autre...</option>
+                        </select>
+                        <label for="num_people">Nombre de personnes</label>
+                    </div>
+
+                    <!-- Custom number input for "other" option -->
+                    <div class="form-floating" id="customNumPeople" style="display: none;">
+                        <input type="number" class="form-control" id="custom_num_people" name="custom_num_people" placeholder="Nombre de personnes" min="11">
+                        <label for="custom_num_people">Nombre personnalisé de personnes</label>
+                    </div>
+
+                    <!-- Special Request -->
+                    <div class="form-floating">
+                        <textarea class="form-control" id="special_request" name="special_request" placeholder="Demande spéciale" style="height: 100px"></textarea>
+                        <label for="special_request">Demande spéciale</label>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <div class="form-group">
+                        <button class="btn-submit" type="submit">Réserver maintenant</button>
+                    </div>
+                </div>
+            </form>
+
+            <!-- Reservation Summary -->
+            <div id="reservationSummary" class="summary" style="display: none;">
+                <h3>Réservation effectuée</h3>
+                <p id="summaryText"></p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- Section Team -->
+<div class="team-section">
+    <h5>Membres de l'équipe</h5>
+    <h1>Nos Chefs Maîtres</h1>
+    
+    <div class="chef-container">
+        <!-- Chef Gordon Ramsay -->
+        <div class="chef-card">
+            <div class="chef-image">
+                <img src="image/chef.jpg" alt="Gordon Ramsay">
+            </div>
+            <h5>Gordon Ramsay</h5>
+            <small>Chef étoilé et animateur</small>
+            <div class="chef-social">
+                <a href="https://www.facebook.com/GordonRamsay" target="_blank">
+                    <i class="fab fa-facebook"></i>
+                </a>
+                <a href="https://twitter.com/GordonRamsay" target="_blank">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="https://www.instagram.com/gordongram/" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Chef Jamie Oliver -->
+        <div class="chef-card">
+            <div class="chef-image">
+                <img src="image/chef1.jpg" alt="Jamie Oliver">
+            </div>
+            <h5>Jamie Oliver</h5>
+            <small>Chef et auteur</small>
+            <div class="chef-social">
+                <a href="https://www.facebook.com/jamieoliver" target="_blank">
+                    <i class="fab fa-facebook"></i>
+                </a>
+                <a href="https://twitter.com/jamieoliver" target="_blank">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="https://www.instagram.com/jamieoliver/" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Chef Wolfgang Puck -->
+        <div class="chef-card">
+            <div class="chef-image">
+                <img src="image/chef5.jpg" alt="Wolfgang Puck">
+            </div>
+            <h5>Wolfgang Puck</h5>
+            <small>Chef et restaurateur</small>
+            <div class="chef-social">
+                <a href="https://www.facebook.com/WolfgangPuck" target="_blank">
+                    <i class="fab fa-facebook"></i>
+                </a>
+                <a href="https://twitter.com/wolfgangpuck" target="_blank">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="https://www.instagram.com/wolfgangpuck/" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Chef Rachael Ray -->
+        <div class="chef-card">
+            <div class="chef-image">
+                <img src="image/chef4.jpg" alt="Rachael Ray">
+            </div>
+            <h5>Rachael Ray</h5>
+            <small>Chef et animatrice</small>
+            <div class="chef-social">
+                <a href="https://www.facebook.com/rachaelray" target="_blank">
+                    <i class="fab fa-facebook"></i>
+                </a>
+                <a href="https://twitter.com/rachaelray" target="_blank">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="https://www.instagram.com/rachaelray/" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Chef José Andrés -->
+        <div class="chef-card">
+            <div class="chef-image">
+                <img src="image/chef3.jpg" alt="José Andrés">
+            </div>
+            <h5>José Andrés</h5>
+            <small>Chef et philanthrope</small>
+            <div class="chef-social">
+                <a href="https://www.facebook.com/JoseAndres" target="_blank">
+                    <i class="fab fa-facebook"></i>
+                </a>
+                <a href="https://twitter.com/chefjoseandres" target="_blank">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="https://www.instagram.com/chefjoseandres/" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="carousel-container">
+    <h2 class="carousel-title">Ce que nos clients disent</h2>
+    <div class="carousel">
+        <!-- Avis 1 -->
+        <div class="carousel-item">
+            <div class="review-card">
+                <div class="user-info">
+                    <img src="image/lina.jpg" alt="Utilisateur 1">
+                    <span>Lina L.</span>
+                </div>
+                <h5>Excellente expérience !</h5>
+                <p>Le service était rapide et efficace, je recommande vivement.</p>
+                <div class="rating">⭐⭐⭐⭐⭐</div>
+            </div>
+        </div>
+
+        <!-- Avis 2 -->
+        <div class="carousel-item">
+            <div class="review-card">
+                <div class="user-info">
+                    <img src="image/amine.jpg" alt="Utilisateur 2">
+                    <span>Amine E.</span>
+                </div>
+                <h5>Très bon service</h5>
+                <p>Les produits étaient de qualité et le personnel très professionnel.</p>
+                <div class="rating">⭐⭐⭐⭐</div>
+            </div>
+        </div>
+
+        <!-- Avis 3 -->
+        <div class="carousel-item">
+            <div class="review-card">
+                <div class="user-info">
+                    <img src="image/leila.jpg" alt="Utilisateur 3">
+                    <span>Leila H.</span>
+                </div>
+                <h5>Service impeccable</h5>
+                <p>Tout était parfait, j'ai vraiment apprécié mon expérience.</p>
+                <div class="rating">⭐⭐⭐⭐⭐</div>
+            </div>
+        </div>
+
+        <!-- Avis 4 -->
+        <div class="carousel-item">
+            <div class="review-card">
+                <div class="user-info">
+                    <img src="image/anas.jpg" alt="Utilisateur 4">
+                    <span>Anas Y.</span>
+                </div>
+                <h5>Superbe qualité</h5>
+                <p>Le produit est au top, livraison rapide et soignée.</p>
+                <div class="rating">⭐⭐⭐⭐</div>
+            </div>
+        </div>
+
+        <!-- Avis 5 -->
+        <div class="carousel-item">
+            <div class="review-card">
+                <div class="user-info">
+                    <img src="image/isabelle.jpg" alt="Utilisateur 5">
+                    <span>Isabelle A.</span>
+                </div>
+                <h5>Très satisfait</h5>
+                <p>Je reviendrai, très bon rapport qualité-prix.</p>
+                <div class="rating">⭐⭐⭐⭐⭐</div>
+            </div>
+        </div>
+
+        <!-- Avis 6 -->
+        <div class="carousel-item">
+            <div class="review-card">
+                <div class="user-info">
+                    <img src="image/marina.jpg" alt="Utilisateur 6">
+                    <span>Marina H.</span>
+                </div>
+                <h5>Bon produit</h5>
+                <p>Bonne qualité, mais j'ai dû attendre un peu longtemps pour la livraison.</p>
+                <div class="rating">⭐⭐⭐⭐</div>
+            </div>
+        </div>
+
+        <!-- Avis 7 -->
+        <div class="carousel-item">
+            <div class="review-card">
+                <div class="user-info">
+                    <img src="image/maha.jpg" alt="Utilisateur 7">
+                    <span>Maha J.</span>
+                </div>
+                <h5>Exceptionnel</h5>
+                <p>Tout est parfait, l'équipe est très professionnelle.</p>
+                <div class="rating">⭐⭐⭐⭐⭐</div>
+            </div>
+        </div>
+
+        <!-- Avis 8 -->
+        <div class="carousel-item">
+            <div class="review-card">
+                <div class="user-info">
+                    <img src="image/jade.jpg" alt="Utilisateur 8">
+                    <span>Jade I.</span>
+                </div>
+                <h5>Très bon service client</h5>
+                <p>Le service client a été réactif et m'a bien assisté dans ma démarche.</p>
+                <div class="rating">⭐⭐⭐⭐</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Flèches de navigation -->
+    <button class="prev-btn" onclick="moveSlide(-1)">&#10094;</button>
+    <button class="next-btn" onclick="moveSlide(1)">&#10095;</button>
+</div>
+<!-- Conteneur de la chatbox -->
+<h2>Posez votre question et nous y répondrons en direct !</h2>
+<div class="chatbox-container">
+    <div class="chatbox" id="chatbox"></div>
+    <textarea class="input-box" id="msg" placeholder="Tapez un message..."></textarea>
+    <button id="sendBtn">Envoyer</button>
+    <div class="error" id="error"></div>
+</div>
+
+<div class="footer">
+    <div class="footer-container">
+        <div class="footer-section">
+            <h4>À propos de nous</h4>
+            <a href="about.html">À propos de nous</a>
+            <a href="contact.html">Contactez-nous</a>
+            <a href="#" id="privacyBtn">Politique de confidentialité</a>
+            <a href="#" id="termsBtn">Termes & Conditions</a>
+        </div>
+
+        <div class="footer-section">
+            <h4>Contactez-nous</h4>
+            <p><i class="fa fa-map-marker-alt"></i> <a href="https://www.google.com/maps?q=123+Street,+New+York,+USA" target="_blank">10 Rue Massillon, Clermont-Ferrand, France</a></p>
+            <p><i class="fa fa-phone-alt"></i> <a href="tel:+012345654410">+012345654410</a></p>
+            <p><i class="fa fa-envelope"></i> <a href="mailto:info@gmail.com">info@gmail.com</a></p>
+            <div class="social-icons">
+                <a href="https://twitter.com/MC93Restaurant" class="social-icon" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://facebook.com/resto.alabonneheure" class="social-icon" target="_blank"><i class="fab fa-facebook"></i></a>
+                <a href="https://instagram.com/mun_restaurant_paris" class="social-icon" target="_blank"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-section">
+            <h4>Horaires</h4>
+            <p>Lundi - Samedi: 09h00 - 21h00</p>
+
+            <h4>Newsletter</h4>
+            <p>Recevez nos offres exclusives et les dernières nouvelles directement dans votre boîte de réception !</p>
+            <div class="newsletter-form">
+                <input type="email" id="emailInput" placeholder="Votre email" aria-label="Votre email">
+                    <a href="formulaire.html" id="subscribeBtn" class="btn-link">S'inscrire</a>
+                    <div class="newsletter-description">
+                        <p>En vous inscrivant, vous acceptez de recevoir nos communications par email. Vous pouvez vous désinscrire à tout moment.</p>
+                    </div>
+                    <div id="confirmationMessage" class="confirmation-message"></div>
+                    <div id="errorMessage" class="error-message"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="footer-bottom">
+    <p>&copy; <a href="#">Restaurant Sephora & Meryem, Régalez-vous.</a></p>
+</div>
+<!-- Modal Politique de confidentialité -->
+<div id="privacyModal" class="modal" style="display: none;">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h5 class="modal-title">Politique de confidentialité</h5>
+            <button type="button" class="close-btn" onclick="closeModal('privacyModal')">×</button>
+        </div>
+        <div class="modal-body">
+            <h6>Introduction</h6>
+            <p>Votre confidentialité est importante pour nous...</p>
+
+            <h6>Collecte de données</h6>
+            <p>Nous collectons des informations lorsque vous vous inscrivez...</p>
+
+            <h6>Utilisation des données</h6>
+            <p>Les informations que nous collectons peuvent être utilisées...</p>
+
+            <h6>Sécurité</h6>
+            <p>Nous mettons en œuvre des mesures de sécurité...</p>
+
+            <h6>Cookies</h6>
+            <p>Nous utilisons des cookies pour améliorer votre expérience...</p>
+
+            <h6>Modification de la politique</h6>
+            <p>Nous nous réservons le droit de modifier cette politique...</p>
+        </div>
+        <div class="modal-footer">
+            <button type="button" onclick="closeModal('privacyModal')">Fermer</button>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Termes & Conditions -->
+<div id="termsModal" class="modal" style="display: none;">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h5 class="modal-title">Termes & Conditions</h5>
+            <button type="button" class="close-btn" onclick="closeModal('termsModal')">×</button>
+        </div>
+        <div class="modal-body">
+            <h6>Conditions d'utilisation</h6>
+            <p>En utilisant notre site, vous acceptez d'être lié par les termes...</p>
+
+            <h6>Utilisation du site</h6>
+            <p>Vous vous engagez à utiliser ce site à des fins légales...</p>
+
+            <h6>Propriété intellectuelle</h6>
+            <p>Tout le contenu disponible sur notre site est protégé...</p>
+
+            <h6>Responsabilité</h6>
+            <p>Nous ne sommes pas responsables des pertes ou dommages...</p>
+
+            <h6>Modifications des termes</h6>
+            <p>Nous nous réservons le droit de modifier ces termes...</p>
+
+            <h6>Loi applicable</h6>
+            <p>Ces termes sont régis par les lois de [pays ou région]...</p>
+        </div>
+        <div class="modal-footer">
+            <button type="button" onclick="closeModal('termsModal')">Fermer</button>
+        </div>
+    </div>
+</div>
+
+<script src="javaScript/script.js"></script>
+</body>
+</html>

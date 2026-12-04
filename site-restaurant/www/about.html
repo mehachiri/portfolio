@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos de nous</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+
+    <!-- Google Web Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="CSS/essai_style.css">
+    
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <!-- Colonne des images -->
+            <div class="col-lg-6">
+                <div class="image-gallery">
+                    <img class="wow zoomIn" src="image/patilla.jpg" alt="Image 1">
+                    <img class="wow zoomIn" src="image/lahrira.jpg" alt="Image 2">
+                    <img class="wow zoomIn" src="image/taktouka.jpg" alt="Image 3">
+                    <img class="wow zoomIn" src="image/gateau.jpg" alt="Image 4">
+                </div>
+            </div>
+
+            <!-- Colonne du texte -->
+            <div class="col-lg-6">
+                <h5 class="section-title wow fadeInUp">À propos de nous</h5>
+                <h1 class="main-title wow fadeInUp">Bienvenue à <i class="fa fa-utensils text-primary me-2"></i>Restaurant</h1>
+                <p class="main-text wow fadeInUp">Notre restaurant offre une expérience culinaire inoubliable, alliant des plats traditionnels et modernes dans un cadre chaleureux et accueillant.</p>
+                <p class="main-text wow fadeInUp">Venez découvrir des saveurs uniques créées par nos chefs expérimentés qui mettent un point d'honneur à la qualité des ingrédients et à la présentation des plats.</p>
+
+                <div class="row">
+                    <!-- Années d'expérience -->
+                    <div class="col-6">
+                        <div class="counter-box wow fadeInUp">
+                            <h1 class="experience-count" data-count="15">0</h1>
+                            <div>
+                                <p>Années d'</p>
+                                <h6>Expérience</h6>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Nombre de chefs populaires -->
+                    <div class="col-6">
+                        <div class="counter-box wow fadeInUp">
+                            <h1 class="chef-count" data-count="50">0</h1>
+                            <div>
+                                <p>Chefs</p>
+                                <h6>Populaires</h6>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bouton "En savoir plus" -->
+                <button class="btn-primary wow fadeInUp" id="openModalBtn">En savoir plus</button>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Modale "En savoir plus" -->
+    <div class="modal" id="enSavoirPlusModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <span class="close" id="closeModalBtn">&times;</span>
+                <h5 class="modal-title">En savoir plus</h5>
+            </div>
+            <div class="modal-body">
+                <p>Notre restaurant est un lieu où la passion de la cuisine rencontre la créativité. Depuis 15 ans, nous nous efforçons de vous offrir des plats exceptionnels réalisés par nos chefs talentueux. Venez découvrir une expérience culinaire inoubliable avec une variété de saveurs, des plats végétariens aux desserts gourmands.</p>
+                <p>Nous sommes fiers d'avoir plus de 50 chefs talentueux qui apportent leur expertise et leur amour de la cuisine pour créer des expériences gastronomiques uniques.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- jQuery pour l'animation et gestion de la modale -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    
+<section class="speciality" id="speciality">
+    <h2 class="heading">Nos Spécialités</h2>
+    <div class="container">
+        <div class="box">
+            <img src="image/pastilla.jpg" alt="Pastilla marocaine">
+            <div class="content">
+                <h3>Pastilla Marocaine</h3>
+                <p>Un délicieux feuilleté farci au poulet et aux amandes, saupoudré de sucre glace et de cannelle.</p>
+            </div>
+        </div>
+        <div class="box">
+            <img src="image/couscous.jpg" alt="Couscous Royal">
+            <div class="content">
+                <h3>Couscous Royal</h3>
+                <p>Semoule fine servie avec un assortiment de viandes et de légumes mijotés dans un bouillon parfumé.</p>
+            </div>
+        </div>
+        <div class="box">
+            <img src="image/gateau.jpg" alt="Gâteaux Orientaux">
+            <div class="content">
+                <h3>Gâteaux Orientaux</h3>
+                <p>Un assortiment de douceurs sucrées aux amandes, miel et fleur d'oranger.</p>
+            </div>
+        </div>
+        <div class="box">
+            <img src="image/lahrira.jpg" alt="Harira Marocaine">
+            <div class="content">
+                <h3>Harira Marocaine</h3>
+                <p>Une soupe traditionnelle aux tomates, pois chiches et lentilles, relevée d'épices savoureuses.</p>
+            </div>
+        </div>
+        <div class="box">
+            <img src="image/tajine.jpg" alt="Tajine de Poulet">
+            <div class="content">
+                <h3>Tajine de Poulet</h3>
+                <p>Un plat mijoté aux saveurs uniques, agrémenté d'olives, citron confit et épices.</p>
+            </div>
+        </div>
+        <div class="box">
+            <img src="image/plat_cameroun.jpg" alt="Ndolé Camerounais">
+            <div class="content">
+                <h3>Ndolé Camerounais</h3>
+                <p>Un plat traditionnel à base de feuilles de ndolé, d'arachides et de viande ou de crevettes.</p>
+            </div>
+        </div>
+        <div class="box">
+            <img src="image/Poisson_Braise_Camerounais.jpg" alt="Poisson Braisé">
+            <div class="content">
+                <h3>Poisson Braisé</h3>
+                <p>Poisson grillé assaisonné avec des épices locales, servi avec du plantain mûr ou du manioc.</p>
+            </div>
+        </div>
+        <div class="box">
+            <img src="image/fish.jpg" alt="Mbongo Tchobi">
+            <div class="content">
+                <h3>Mbongo Tchobi</h3>
+                <p>Un délicieux ragoût de poisson préparé avec une sauce noire épicée à base d'épices locales.</p>
+            </div>
+        </div>
+        <div class="box">
+            <img src="image/eru.jpg" alt="Eru Camerounais">
+            <div class="content">
+                <h3>Eru Camerounais</h3>
+                <p>Un plat savoureux à base de légumes verts, de viande et d'huile de palme, accompagné de fufu.</p>
+            </div>
+        </div>
+        <div class="box">
+            <img src="image/plat1.jpg" alt="Couscous Camerounais">
+            <div class="content">
+                <h3>Couscous Camerounais</h3>
+                <p>Un plat à base de semoule de manioc ou de maïs, souvent accompagné de poisson ou de viande.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<script src="javaScript/about.js"></script>
+</body>
+</html>

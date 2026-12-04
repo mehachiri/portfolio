@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/speciality.css">
+    <title>Restaurant Gastronomique</title>
+</head>
+<body>
+
+    <!-- SECTION ACCUEIL -->
+    <div class="section alternance">
+        <div class="text">
+            <h2>Bienvenue dans notre restaurant</h2>
+            <p>
+                Découvrez un lieu d'exception où la gastronomie rencontre l'élégance. Nos chefs vous proposent une cuisine raffinée, 
+                préparée avec des ingrédients frais et locaux. Venez déguster des plats uniques dans une ambiance chaleureuse et conviviale.
+            </p>
+        </div>
+        <div class="carousel">
+            <button class="arrow prev" onclick="prevImage(0)">&#10094;</button>
+            <img src="image/resto1.jpg" alt="Image du restaurant - Vue intérieure" class="active">
+            <img src="image/resto3.jpg" alt="Image du restaurant - Plat gourmet">
+            <img src="image/resto4.jpg" alt="Image du restaurant - Ambiance chaleureuse">
+            <button class="arrow next" onclick="nextImage(0)">&#10095;</button>
+        </div>
+    </div>
+
+    <!-- SECTION PLATS PRINCIPAUX -->
+    <div class="section alternance">
+        <div class="text">
+            <h2>Nos plats signature</h2>
+            <p>
+                Nos plats sont préparés avec passion et créativité. Que vous soyez amateur de viande tendre, 
+                de poisson frais ou de plats végétariens, nous avons de quoi satisfaire toutes les envies.
+            </p>
+        </div>
+        <div class="carousel">
+            <button class="arrow prev" onclick="prevImage(1)">&#10094;</button>
+            <img src="image/pastilla.jpg" alt="Plat de pastilla marocain" class="active">
+            <img src="image/patilla.jpg" alt="Variation de pastilla">
+            <img src="image/couscous.jpg" alt="Plat traditionnel de couscous">
+            <button class="arrow next" onclick="nextImage(1)">&#10095;</button>
+        </div>
+    </div>
+
+    <!-- SECTION DESSERTS -->
+    <div class="section alternance">
+        <div class="text">
+            <h2>Nos desserts gourmands</h2>
+            <p>
+                Terminez votre repas en beauté avec nos desserts faits maison. 
+                Des pâtisseries délicates aux fruits frais en passant par nos chocolats fondants, 
+                il y en a pour tous les goûts.
+            </p>
+        </div>
+        <div class="carousel">
+            <button class="arrow prev" onclick="prevImage(2)">&#10094;</button>
+            <img src="image/dessert1.jpg" alt="Dessert chocolaté" class="active">
+            <img src="image/dessert2.jpg" alt="Pâtisserie fine">
+            <img src="image/dessert3.jpg" alt="Tarte aux fruits frais">
+            <img src="image/dessert4.jpg" alt="Assortiment de desserts">
+            <img src="image/dessert5.jpg" alt="Dessert gourmand">
+            <img src="image/dessert6.jpg" alt="Délice sucré">
+            <button class="arrow next" onclick="nextImage(2)">&#10095;</button>
+        </div>
+    </div>
+
+    <!-- SECTION NOTRE HISTOIRE -->
+    <div class="section alternance">
+        <div class="text">
+            <h2>Notre Histoire</h2>
+            <p>Depuis 1995, notre restaurant propose une cuisine authentique inspirée des recettes familiales transmises de génération en génération. Chaque plat raconte une histoire, un voyage culinaire à travers le temps.</p>
+        </div>
+        <div class="carousel">
+            <button class="arrow prev" onclick="prevImage(3)">&#10094;</button>
+            <img src="image/histoire1.jpg" alt="Histoire du restaurant" class="active">
+            <img src="image/hsitoire2.jpg" alt="Recettes familiales traditionnelles">
+            <button class="arrow next" onclick="nextImage(3)">&#10095;</button>
+        </div>
+    </div>
+
+    <!-- SECTION NOS CHEFS -->
+    <div class="section alternance">
+        <div class="text">
+            <h2>Nos Chefs et l'Équipe</h2>
+            <p>Notre chef, Pierre Dupont, formé dans les plus grandes cuisines étoilées, allie créativité et tradition pour offrir une expérience inoubliable. Il est accompagné d’une équipe passionnée et talentueuse.</p>
+        </div>
+        <div class="carousel">
+            <button class="arrow prev" onclick="prevImage(4)">&#10094;</button>
+            <img src="image/chefResto1.jpg" alt="Chef Pierre Dupont en cuisine" class="active">
+            <img src="image/chefResto2.jpg" alt="Équipe de cuisine en pleine action">
+            <button class="arrow next" onclick="nextImage(4)">&#10095;</button>
+        </div>
+    </div>
+
+    <!-- SECTION ÉVÉNEMENTS -->
+    <div class="section alternance">
+        <div class="text">
+            <h2>Les Événements et Soirées Spéciales</h2>
+            <p>Rejoignez-nous chaque vendredi pour une soirée jazz et gastronomie ! Découvrez aussi nos menus spéciaux pour les fêtes et nos soirées à thème exclusives.</p>
+        </div>
+        <div class="carousel">
+            <button class="arrow prev" onclick="prevImage(5)">&#10094;</button>
+            <img src="image/soiré1.jpg" alt="Soirée jazz et gastronomie" class="active">
+            <img src="image/soire2.jpg" alt="Ambiance festive">
+            <img src="image/soire3.jpg" alt="Soirée à thème">
+            <img src="image/soire4.jpg" alt="Événement spécial">
+            <button class="arrow next" onclick="nextImage(5)">&#10095;</button>
+        </div>
+    </div>
+
+    <!-- SECTION PRODUITS LOCAUX -->
+    <div class="section alternance">
+        <div class="text">
+            <h2>Nos Ingrédients et Produits Locaux</h2>
+            <p>Nous sélectionnons nos légumes directement auprès de producteurs locaux et nos viandes proviennent d’élevages respectueux du bien-être animal. Une qualité garantie dans chaque assiette.</p>
+        </div>
+        <div class="carousel">
+            <button class="arrow prev" onclick="prevImage(6)">&#10094;</button>
+            <img src="image/epice1.jpg" alt="Épices locales" class="active">
+            <img src="image/epice2.jpg" alt="Produits locaux variés">
+            <img src="image/epice3.jpg" alt="Ingrédients frais">
+            <button class="arrow next" onclick="nextImage(6)">&#10095;</button>
+        </div>
+    </div>
+
+    <!-- SECTION TÉMOIGNAGES -->
+    <div class="section alternance">
+        <div class="text">
+            <h2>Témoignages et Expériences des Clients</h2>
+            <p>Nos clients sont ravis de notre restaurant ! Plongez dans leurs témoignages et découvrez les expériences culinaires exceptionnelles qui les ont séduits.</p>
+        </div>
+        <div class="carousel">
+            <button class="arrow prev" onclick="prevImage(7)">&#10094;</button>
+            <img src="image/avisClient1.jpg" alt="Avis client positif" class="active">
+            <img src="image/avisClient2.jpg" alt="Commentaire client satisfait">
+            <img src="image/avisClient3.jpg" alt="Témoignage enthousiaste">
+            <button class="arrow next" onclick="nextImage(7)">&#10095;</button>
+        </div>
+    </div>
+    <script src="javaScript/speciality.js"></script>
+
+</body>
+</html>

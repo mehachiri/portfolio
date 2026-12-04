@@ -1,0 +1,94 @@
+/* RESET DE BASE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Arial', sans-serif;
+    background: #f4f4f9;
+    padding: 20px;
+    color: #333;
+}
+h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: #0c3b8c;
+}
+p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+/* Mise en page des sections */
+.section {
+    display: flex;
+    align-items: center;
+    margin-bottom: 80px;
+    transition: all 0.3s ease;
+}
+.section:nth-child(even) {
+    flex-direction: row-reverse;
+}
+.text {
+    flex: 1;
+    padding: 30px;
+    max-width: 600px;
+}
+
+/* CARROUSEL */
+.carousel {
+    position: relative;
+    width: 100%;
+    max-width: 600px;  /* Limite la largeur du carrousel */
+    height: 300px;     /* Hauteur fixe pour le carrousel */
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    margin: 0 auto;    /* Centrage du carrousel */
+}
+
+.carousel img {
+    width: 100%;        /* L'image prend toute la largeur du carrousel */
+    height: 100%;       /* L'image prend toute la hauteur du carrousel */
+    object-fit: cover;  /* Maintient le ratio de l'image tout en remplissant l'espace */
+    display: none;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.carousel img.active {
+    display: block;
+    opacity: 1;
+}
+
+
+/* FLÈCHES DE NAVIGATION */
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 15px;
+    border-radius: 50%;
+    transition: background 0.3s ease;
+}
+.arrow:hover {
+    background: rgba(0, 0, 0, 0.7);
+}
+.prev { left: 15px; }
+.next { right: 15px; }
+
+/* STYLES DE RÉPONSE */
+.section h2, .section p {
+    text-align: center;
+}
+
+/* POUR LES TITRES ET IMAGES */
+.text h2 {
+    color: #0c3b8c;
+}

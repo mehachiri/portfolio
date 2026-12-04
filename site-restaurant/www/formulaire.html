@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription</title>
+    <link rel="stylesheet" href="CSS/formulaire.css">
+    
+</head>
+<body>
+    <h1>Inscription</h1>
+    <noscript>
+        <p class = "no-js-warning">⚠️ JavaScript doit être activé pour utiliser ce formulaire.</p>
+    </noscript>
+    <form action = "htbin/register.py" method="post">
+        <label for = "lastname"> Nom :</label>
+        <input type = "text" id = "lastname" name="lastname" required>
+        <label for = "firstname">Prénom :</label>
+        <input type = "text" id = "firstname" name="firstname" required>
+        <label for = "birthdate">Date de naissance (jj/mm/aaaa) :</label>
+        <input type = "text" id = "birthdate" name="birthdate">
+        <label for = "username">Nom d'utilisateur :</label>
+        <input type = "text" id = "username" name="username" required>
+        <label for = "userpwd">Mot de passe :</label>
+        <input type = "password" id="userpwd" name="userpwd" required>
+        <label for = "useremail">Adresse email :</label>
+        <input type = "text" id = "useremail" name="useremail" required>
+        <button type = "submit" id = "submit" disabled>Envoyer</button>
+    </form>
+    <script src="javaScript/validation.js"></script>
+    
+</body>
+</html>
